@@ -1,0 +1,6 @@
+{
+  "name": "ÖL-ARKADEN",
+  "description": "Retro pixel-slumpgenerator för spelkvällen med ölstraff, spelhandikapp och 8-bitars ljud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
